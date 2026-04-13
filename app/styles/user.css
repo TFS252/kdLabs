@@ -1,0 +1,40 @@
+/* ================= USER THEME ================= */
+
+.user {
+  /* ===== BACKGROUND ===== */
+
+  --color-bg-base: #fff8f2; /* bg-orange-50 */
+  --color-bg-soft: #f5ede3; /* bg-rose-100 */
+  --color-bg-muted: #efe7dd; /* bg-stone-200 */
+  --color-card: #ffffff; /* bg-white */
+
+  /* ===== TEXT ===== */
+
+  --color-text-primary: #1e1b15; /* bg-stone-900 */
+  --color-text-secondary: #1c3974; /* bg-gray-500 */
+
+  /* ===== BRAND ===== */
+
+  --color-primary: #62578c; /* bg-slate-500 */
+  --color-primary-dark: #6a577a; /* bg-zinc-500 */
+  --color-accent: #9b8ec7; /* bg-slate-400 */
+
+  /* ===== SUPPORT COLORS ===== */
+
+  --color-secondary: #466368; /* bg-slate-600 */
+  --color-highlight: #c6e5eb; /* bg-slate-300 */
+
+  /* ===== UI ELEMENTS ===== */
+
+  --color-border: #cac4d0; /* bg-stone-300 */
+  --color-muted: #cac4d0; /* bg-stone-300 */
+
+  /* ===== SHADOW ===== */
+
+  --shadow-card: 0 6px 20px rgba(0, 0, 0, 0.06);
+
+  /* ===== GRADIENTS ===== */
+
+  --gradient-primary: linear-gradient(135deg, #62578c, #9b8ec7);
+  --gradient-soft: linear-gradient(135deg, #fff8f2, #f5ede3);
+}
